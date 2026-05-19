@@ -1,0 +1,127 @@
+/* General Setup */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #cb2626;
+    background-color: #dbe7da; /* Soft off-white */
+    margin: 0;
+    padding: 0;
+}
+/* Navigation Menu */
+.menu {
+    background-color: #ecfaf0;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    color: #426dd3; /* Pale gold */
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #aac6a4;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+/* Typography */
+h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    border-bottom: 2px solid #d4af37; /* Gold accent */
+    display: inline-block;
+    margin-bottom: 10px;
+    text-align: center
+}
+
+h2, h3, h4, h5 {
+    color: #4a4a4a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 30px;
+}
+
+/* Profile Image */
+img {
+    border-radius: 4px;
+    display: block;
+    margin: 20px 0;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #2c3e50;
+    color: rgb(226, 244, 157);
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #fcde93;
+}
+
+tr:hover {
+    background-color: #7a917c;
+}
+
+/* Lists and Skills */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Links and Buttons */
+a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #b8962d;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #888;
+}
